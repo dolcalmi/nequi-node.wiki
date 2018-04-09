@@ -64,6 +64,7 @@ const status = await nequiClient.pushPayments.getStatus({
 ```
 
 ### Reversar pago
+### Solicitud
 
 ``` js
 import nequi from 'nequi';
