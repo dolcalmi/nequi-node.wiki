@@ -1,7 +1,7 @@
-# Servicios
+## Servicios
 * [Pagos con notificación](Pagos-con-notificación)
 
-# Configuración Producción
+## Configuración Producción
 
 ``` js
 import nequi from 'nequi';
