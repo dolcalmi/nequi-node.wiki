@@ -63,7 +63,12 @@ const status = await nequiClient.pushPayments.getStatus({
  35 - Realizado 
 ```
 
-### Reversar pago
+## Reversar pago
+
+El reverso se puede realizar antes del corte de Nequi, es decir, durante el mismo día de la transacción.
+
+Nota: observación encontrada durante las pruebas. NO ES OFICIAL
+
 ### Solicitud
 
 ``` js
